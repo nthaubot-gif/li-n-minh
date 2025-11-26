@@ -1,0 +1,658 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif; /* Đặt font chung cho body */
+    overflow-x: hidden; /* Ẩn thanh cuộn ngang thừa */
+}
+
+img {
+    max-width: 100%; /* Đảm bảo ảnh không bao giờ to hơn khung chứa */
+    height: auto;
+    display: block;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+html{
+    width: 100%;
+}
+
+/* headerseach-test */
+#headerseach .headerseach-test{
+    background-color: aqua;
+    height: 80px;
+    width: 100%;
+}
+
+
+
+#howtoplay{
+    display: flex;
+    flex-direction: column;
+    /* align-items: flex-end; */
+    
+}
+
+/* background-header */
+.background-header img{
+    width: 1920px;
+    height: 100%;
+    /* display: flex; */
+}
+.background-header{
+    position: relative;
+    /* padding-top: 96px; */
+    height: 522px; 
+    overflow: hidden; 
+}
+
+/* header */
+.update-container{
+    width: 1920px;
+    padding: 0 48px;
+    margin: 0 10%;
+    display: flex;
+    /* position: absolute; */
+    /* justify-content: center; */
+    
+    
+}
+.update-header{
+    position: absolute;
+    top: 0;
+    padding-top: 250px;
+    width: 616px;
+    /* padding: 0 48px; */
+    display: flex;
+    flex-direction: column;
+    
+}
+/* Supertitle */
+
+.update-container .update-header .update-supertitle{
+    font-family: Inter, sans-serif;
+    word-break: break-word;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+/* Title */
+.update-header .update-title {
+    text-wrap: balance;
+    word-break: break-word;
+    font-family: "Beaufort for LOL", sans-serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 72px;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 16px;
+}
+/* Description */
+.update-header .update-description {
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    word-break: break-word;
+    font-size: 18px;
+    line-height: 28px;
+    color: rgb(255, 255, 255);
+}
+/* CTA Button */
+.update-header .cta-text {
+color: #0A1428;
+}
+.update-header .btn-primary{
+    padding: 24px 34px;
+    background-color: #C8AA6E;
+    line-height: 10;
+    text-decoration: none;
+}
+.update-header .btn-primary:hover{
+    background-color: #d3bb8b;
+}
+
+#howtoplay-section .section-content{
+    width: 100%;
+    min-height: 544px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section-header .section-supertitle,
+.section-header .section-title,
+.section-header .section-body {
+    width: 784px; 
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #0a1428;
+}
+
+.section-supertitle {
+    font-family: Inter, sans-serif;
+    word-break: break-word;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 500;
+    color: #0a1428;
+    margin-bottom: 20px;
+}
+.section-header > .section-title > h2{
+    text-wrap: balance;
+    word-break: break-word;
+    font-family: Inter, sans-serif;
+    font-style: italic;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 63px;
+    line-height: 72px;
+    margin-bottom: 30px;
+}
+.section-header > .section-body > p{
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    word-break: break-word;
+    font-size: 18px;
+    line-height: 28px;
+    color: rgb(10, 20, 40);
+}
+
+
+/* 1. Định nghĩa khung chứa có chiều cao cố định 640px */
+.background-body-img {
+    width: 100%;      /* Chiều rộng full màn hình */
+    height: 640px;    /* Chiều cao cố định như bạn muốn */
+    overflow: hidden; /* Ẩn những phần ảnh bị thừa ra ngoài khung */
+}
+ 
+.background-body .background-body-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: relative;
+    inset: 0px;
+    
+    /* border: 1px solid rgb(0, 0, 0);  */
+    z-index: 2;
+}
+
+.videobackground {
+    position: relative;
+    z-index: 2; /* cho video nổi trên */
+    top: -30px; /* kéo cả block video lên */
+
+    width: 100%;
+    height: 640px; /* tùy chỉnh */
+    overflow: hidden;
+}
+.videobackground video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* video phủ kín */
+}
+.video-overlay{
+    position: absolute;
+    top: 50%;  /* căn giữa dọc */
+    left: 50%; /* căn giữa ngang */
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 2; /* chắc chắn nằm trên video */
+    padding: 0 30px;
+}
+.videobackground .overlay{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.videobackground .video-overlay h1{
+    font-size: 64px;
+    white-space: nowrap;  /* không cho xuống dòng */
+    padding-bottom: 20px;
+    font-style: italic; /* chữ nghiêng */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+}
+.videobackground .video-overlay p{
+    max-width: 784px;
+    margin: 0 auto;     /* căn giữa đoạn mô tả */
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+
+
+.chon-logo {
+    /* transform: translate3d(0px, 0px, 0px); */
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+}
+.khung-logo{
+    text-align: center;
+    justify-items: center;
+    cursor: pointer;     /* Biến con trỏ chuột thành bàn tay */
+    opacity: 0.5;        /* Mờ đi một chút */
+    transition: 0.3s;    /* Hiệu ứng chuyển đổi mượt */
+}
+/* Khi di chuột vào hoặc khi đang được chọn (có class active) */
+.khung-logo:hover, 
+.khung-logo.active {
+    opacity: 1;          /* Sáng rõ lên */
+    transform: scale(1.1); /* Phóng to nhẹ lên 1 xíu */
+}
+/* Style cho chữ bên dưới logo */
+.khung-logo p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px; /* Giãn chữ ra cho sang */
+}
+.phahuycancu-tieu-de,.phahuycancu-mo-ta{
+    display: flex;
+    justify-content: center;
+}
+.cho-an-nut{
+    color: white;
+}
+
+/* --- SECTION PHÁ HỦY CĂN CỨ --- */
+.phahuycancu {
+    position: relative;
+    top: -31px;
+    background-color: rgb(10, 20, 40);
+    padding: 80px 48px; /* Padding rộng ra cho thoáng */
+    
+    /* QUAN TRỌNG: CHUYỂN SANG HÀNG NGANG */
+    display: flex;
+    flex-direction: row; 
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: center;
+    gap: 50px; /* Khoảng cách giữa Cột Trái và Cột Phải */
+}
+
+/* --- CỘT TRÁI (Chữ & Nút) --- */
+.cho-an-nut {
+    width: 40%; /* Chiếm 40% chiều rộng */
+    color: white;
+    text-align: center; /* Căn giữa nội dung bên trong cột trái */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10; /* Đảm bảo nổi lên trên */
+}
+
+.phahuycancu-tieu-de {
+    font-family: "Beaufort for LOL", sans-serif;
+    font-size: 64px; /* To hơn cho giống ảnh */
+    font-weight: 800;
+    font-style: italic;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.phahuycancu-mo-ta {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 100%; /* Giới hạn độ rộng chữ để không bị bè */
+    margin-bottom: 40px;
+    color: #f0f0f0;
+}
+
+/* Logo và Nút bấm */
+.chon-logo {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.khung-logo {
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+    text-align: center;
+}
+.khung-logo:hover, .khung-logo.active {
+    opacity: 1;
+    transform: scale(1.1);
+}
+.khung-logo img {
+    width: 80px;
+    margin-bottom: 10px;
+    margin: 0 auto; /* Căn giữa ảnh logo */
+}
+.khung-logo p {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* --- CỘT PHẢI (Wrapper chứa Map + Text dưới Map) --- */
+.col-right {
+    width: 60%; /* Chiếm 60% chiều rộng */
+    max-width: 900px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+/* Khung ảnh Map */
+.nhachinh {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Chiều cao cố định cho khung ảnh */
+    margin-bottom: 20px; /* Khoảng cách với dòng chữ bên dưới */
+}
+
+.nhachinh > div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;          /* Mặc định ẩn */
+    transition: opacity 0.5s ease-in-out;
+    z-index: 1;
+}
+/* Style chung cho ảnh bên trong */
+.nhachinh > div img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.anh1, .anh2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.anh1 img, .anh2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Dùng contain để thấy trọn vẹn map isometric */
+    object-position: center; 
+}
+
+/* Text Mô tả chi tiết (Nằm dưới Map) */
+.khung-mota-chitiet {
+    position: relative;
+    width: 100%;
+    height: 100px; /* Giữ chỗ cho chữ không bị nhảy layout */
+    text-align: center; /* Căn giữa giống ảnh mẫu */
+}
+/* 2. Định vị tất cả các khung chữ con nằm chồng lên nhau */
+.khung-mota-chitiet > div {
+    position: absolute;
+    top: 0;
+    /* Căn chỉnh vị trí chữ tùy theo layout (Right hoặc Center) */
+    /* Ở đây ta để width 100% và text-align inherit để nó theo cha */
+    width: 100%; 
+    opacity: 0;          /* Mặc định ẩn */
+    transition: opacity 0.5s ease;
+    z-index: 1;
+}
+/* Style chung cho Tiêu đề (H3) bên trong */
+.khung-mota-chitiet > div h3 {
+    font-family: "Beaufort for LOL", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: white; /* Màu mặc định */
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.mota-1, .mota-2 {
+    position: absolute;
+    top: 0;
+    right: 0; /* Căn sát lề phải */
+    width: 100%;
+    transition: opacity 0.5s ease;
+}
+
+.mota-1 h3, .mota-2 h3 {
+    font-family: "Beaufort for LOL", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.mota-1 h3 { color: white; }
+.mota-2 h3 { color: white; }
+
+.mota-1 p, .mota-2 p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #f0f0f0;
+    max-width: 500px; /* Giới hạn độ dài dòng chữ */
+    margin: 0 auto;
+}
+
+/* Mặc định ẩn/hiện */
+.mota-2, .anh2 { opacity: 0; z-index: 1; }
+.mota-1, .anh1 { opacity: 1; z-index: 2; }
+.khung-mota-chitiet > div p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #f0f0f0;
+    max-width: 500px;
+    margin: 0 auto; /* Căn giữa */
+}
+
+/* phần tăng sức mạnh*/
+/* --- CSS CHUNG CHO SECTION --- */
+.tangsucmanhtuong {
+    background-color: rgb(10, 20, 40);
+    position: relative;
+    bottom: 31px;
+    color: #f0f0f0;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.h1-tangsucmanhtuong h1 {
+    font-style: italic;
+    font-weight: 800;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.mota-tangsucmanhtuong {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    line-height: 1.6;
+    color: #c6c6c6;
+}
+
+/* --- PHẦN MEDIA (VIDEO/ẢNH) --- */
+.video-tangsucmanhtuong {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    position: relative;
+    /* Giữ chiều cao ổn định để không bị giật layout khi chuyển */
+    min-height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.media-content {
+    display: none; /* Mặc định ẩn hết */
+    width: 100%;
+    animation: fadeIn 0.5s ease;
+}
+
+.media-content.active {
+    display: block; /* Chỉ hiện cái có class active */
+}
+
+.media-content video, 
+.media-content img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #333;
+}
+
+/* --- PHẦN ICON (NÚT BẤM) --- */
+.chon-logo-tangsucmanh {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.wrapper-icons {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    padding-bottom: 20px;
+    justify-content: center;
+}
+
+
+
+
+.khung-logo-2 img {
+    width: auto;    
+    height: auto;
+    max-width: 100%;   
+    max-height: 100%;  
+    object-fit: contain; 
+    
+    /* --- SỬA PHẦN NÀY --- */
+    filter: grayscale(100%); /* Vẫn giữ xám để biết chưa chọn */
+    opacity: 0.4;            /* Độ mờ: 0 là ẩn hẳn, 1 là rõ nhất. 0.4 là mờ sương sương */
+    
+    transition: all 0.3s ease;
+}
+
+/* QUAN TRỌNG: Phải thêm đoạn này để khi chọn (active) hoặc di chuột vào thì nó rõ lên */
+.khung-logo-2.active img,
+.khung-logo-2:hover img {
+    filter: grayscale(0%);   /* Trả lại màu gốc */
+    opacity: 1;              /* Hiện rõ 100% */
+}
+
+
+
+/* Trạng thái đang chọn (Active) */
+.khung-logo-2.active {
+    border: 2px solid #d0a85c; /* Viền vàng kim loại */
+    background-color: #1a1a1a;
+}
+
+/* Tạo mũi tên nhỏ chỉ lên trên icon active (giống web LoL) */
+.khung-logo-2.active::after {
+    content: '';
+    position: absolute;
+    bottom: -28px; /* Đẩy xuống chạm đường kẻ */
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 8px;
+    border-style: solid;
+    border-color: transparent transparent transparent transparent; 
+    /* Nếu muốn mũi tên, chỉnh lại border-color. Ở đây ta dùng gạch dưới chân icon */
+}
+
+.khung-logo-2.active img {
+    filter: grayscale(0%); /* Hiện màu icon */
+}
+
+/* --- PHẦN NỘI DUNG CHỮ BÊN DƯỚI --- */
+.noidungtangsumanh {
+    max-width: 700px;
+    margin: 0 auto;
+    min-height: 150px; /* Giữ chiều cao tránh nhảy layout */
+}
+
+.text-content {
+    display: none;
+    animation: slideUp 0.4s ease;
+}
+
+.text-content.active {
+    display: block;
+}
+
+.text-content h3 {
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    letter-spacing: 1px;
+}
+
+
+
+.text-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #a0a0a0;
+}
+
+
+
+
+
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* Responsive: Khi màn hình nhỏ (điện thoại/tablet dọc) thì chuyển về cột dọc */
+@media (max-width: 1024px) {
+    .phahuycancu {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .cho-an-nut, .col-right {
+        width: 100%;
+        align-items: center;
+    }
+    .khung-mota-chitiet {
+        text-align: center;
+    }
+    .mota-1 p, .mota-2 p {
+        margin: 0 auto; /* Căn giữa chữ */
+    }
+    .mota-1, .mota-2 {
+        right: auto; 
+        left: 0;
+    }
+}
